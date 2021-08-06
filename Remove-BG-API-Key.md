@@ -1,6 +1,6 @@
 #           Remove BG Plugin Helps to Remove Background of Your Photos!
 
-##  1.To get an API Key, first of all, let's go to the site: https://accounts.kaleido.ai/users/sign_in
+##  1.To get an API Key, first of all, let's go to the site:https://accounts.kaleido.ai/users/sign_in
  
 ##  2. After registering let's go to this page: https://www.remove.bg/dashboard#
 
